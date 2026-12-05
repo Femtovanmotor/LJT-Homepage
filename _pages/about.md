@@ -9,7 +9,7 @@ redirect_from:
 
 ## About me
 
-I am a first-year Ph.D. candidate at the [HKUST NLP Group](https://github.com/HKUST-NLP), Hong Kong University of Science and Technology, advised by [Professor Junxian He](https://github.com/JunxianHe). I graduated from [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) (SJTU) in June 2024 with a B.Eng. degree.
+I am a first-year Ph.D. candidate at the HKUST NLP Group, Hong Kong University of Science and Technology, advised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. degree.
 
 My research focuses on **natural language processing** and **machine learning**.
 
